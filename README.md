@@ -6,6 +6,16 @@
 
 [ติดตั้ง / Install](#install) · [ใช้งาน / Use](#use) · [ตัวอย่าง / Example](#example)
 
+## ดาวน์โหลด release / Download release
+
+[ดาวน์โหลด User Manual Writer 1.0.1 / Download User Manual Writer 1.0.1](https://github.com/codelv8-org/user-manual-writer/releases/download/v1.0.1/user-manual-writer-1.0.1.zip) · [SHA-256](https://github.com/codelv8-org/user-manual-writer/releases/download/v1.0.1/user-manual-writer-1.0.1.zip.sha256)
+
+**ไทย** · แตก ZIP แล้วคัดลอกโฟลเดอร์ `user-manual-writer` ไปยังปลายทางที่ใช้ติดตั้ง Skill ตามตารางด้านล่าง แพ็กเกจมี `SKILL.md` คู่มือตัวอย่าง และไฟล์ประกอบ
+
+**English** · Extract the ZIP and copy the `user-manual-writer` folder to the destination for your agent listed below. The package includes `SKILL.md`, the sample manual, and its assets.
+
+ตัวอย่างจากแคตตาล็อก / Catalog example · [HTML](https://codelv8-org.github.io/skills/skills/user-manual-writer/examples/catalog-lookup/manual.html) · [Markdown](skills/user-manual-writer/examples/catalog-lookup/USER_MANUAL.md)
+
 <a id="install"></a>
 
 ## ติดตั้ง / Install
