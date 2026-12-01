@@ -28,6 +28,7 @@
 | --- | --- | --- |
 | [Codex](https://learn.chatgpt.com/docs/build-skills) | `.agents/skills/` | `~/.agents/skills/` |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `~/.claude/skills/` |
+| Antigravity (AI Skill Library layout) | `.agent/skills/` | `~/.gemini/config/skills/` |
 | [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.gemini/skills/` หรือ / or `.agents/skills/` | `~/.gemini/skills/` หรือ / or `~/.agents/skills/` |
 | [GitHub Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills) | `.github/skills/` หรือ / or `.agents/skills/` | `~/.copilot/skills/` |
 | [GitHub Copilot in VS Code](https://code.visualstudio.com/docs/agent-customization/agent-skills) | `.github/skills/` หรือ / or `.agents/skills/` | ดูการตั้งค่า VS Code / See VS Code settings |
